@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universo Hogar | Catálogo Completo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilos base */
+        .navbar-universo { background-color: #2c3e50; }
+        .category-section { padding: 60px 0; border-bottom: 1px solid #eee; }
+        .header-title { font-weight: 800; color: #2c3e50; position: relative; display: inline-block; }
+        .header-title::after { content: ''; width: 50%; height: 4px; background: #e67e22; position: absolute; bottom: -10px; left: 25%; }
+        
+        /* Tarjetas y Ajuste de Imágenes */
+        .card-product { border: none; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: 0.3s; height: 100%; overflow: hidden; }
+        .card-product:hover { transform: translateY(-10px); }
+        
+        .product-img { 
+            width: 100%; 
+            height: 220px; 
+            object-fit: cover; 
+            background-color: #f8f9fa; 
+        }
+        
+        .product-body { padding: 20px; display: flex; flex-direction: column; height: 100%; }
+        .price-tag { font-size: 1.4rem; color: #e67e22; font-weight: 800; }
+        .product-specs { font-size: 0.85rem; color: #666; min-height: 45px; flex-grow: 1; }
+    </style>
+</head>
+<body>
+
+    <!-- Menú de Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-universo sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">UNIVERSO HOGAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#cocina">Cocina</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menaje">Vajilla</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#termicos">Térmicos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#electronica">Electrónica</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blanqueria">Blanquería</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <!-- SECCIÓN: COCINA Y ELECTRODOMÉSTICOS -->
+        <section id="cocina" class="category-section text-center">
+            <h2 class="header-title mb-5">COCINA Y ELECTRODOMÉSTICOS</h2>
+            <div class="row g-4 text-start">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/freidora.jpg" class="card-img-top product-img" alt="Freidora">
+                        <div class="product-body">
+                            <h5 class="fw-bold">FREIDORA DE AIRE DIGITAL</h5>
+                            <p class="product-specs">8L XXL, 2400W. Pantalla táctil y gran capacidad.</p>
+                            <div class="text-end"><span class="price-tag">$180.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/hornito.jpg" class="card-img-top product-img" alt="Hornito">
+                        <div class="product-body">
+                            <h5 class="fw-bold">HORNITO 3 EN 1</h5>
+                            <p class="product-specs">Combo estufa, microondas y cafetera en un solo equipo.</p>
+                            <div class="text-end"><span class="price-tag">$95.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/ollas9piezas.jpg" class="card-img-top product-img" alt="Ollas Volcánicas">
+                        <div class="product-body">
+                            <h5 class="fw-bold">JUEGO OLLAS ANTIADHERENTE </h5>
+                            <p class="product-specs">Juego de 9 piezas + 2 utensilios de regalo.</p>
+                            <div class="text-end"><span class="price-tag">$130.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/sandwichera.jpg" class="card-img-top product-img" alt="Sandwichera">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SANDWICHERA 4 PANES</h5>
+                            <p class="product-specs">1600W de potencia para un tostado rápido.</p>
+                            <div class="text-end"><span class="price-tag">$50.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/cafetera.jpg" class="card-img-top product-img" alt="Cafetera">
+                        <div class="product-body">
+                            <h5 class="fw-bold">CAFETERA ELÉCTRICA</h5>
+                            <p class="product-specs">900cc, 650W. Filtro permanente incluido.</p>
+                            <div class="text-end"><span class="price-tag">$50.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/licuadora.jpg" class="card-img-top product-img" alt="Licuadora">
+                        <div class="product-body">
+                            <h5 class="fw-bold">LICUADORA VIDRIO</h5>
+                            <p class="product-specs">500W con triturador de hielo y jarra reforzada.</p>
+                            <div class="text-end"><span class="price-tag">$45.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/mixer.jpg" class="card-img-top product-img" alt="Mixer">
+                        <div class="product-body">
+                            <h5 class="fw-bold">MIXER / BLENDER 4 EN 1</h5>
+                            <p class="product-specs">500W. Incluye accesorios de batido y picado.</p>
+                            <div class="text-end"><span class="price-tag">$45.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/ollas-13.jpg" class="card-img-top product-img" alt="Ollas">
+                        <div class="product-body">
+                            <h5 class="fw-bold">JUEGO DE OLLAS 13 PIEZAS</h5>
+                            <p class="product-specs">Set completo de cocina antiadherente.</p>
+                            <div class="text-end"><span class="price-tag">$40.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/batidora-bowl.jpg" class="card-img-top product-img" alt="Batidora">
+                        <div class="product-body">
+                            <h5 class="fw-bold">BATIDORA CON BOWL</h5>
+                            <p class="product-specs">270W. Ideal para repostería casera.</p>
+                            <div class="text-end"><span class="price-tag">$38.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/donas.jpg" class="card-img-top product-img" alt="Maq Donas">
+                        <div class="product-body">
+                            <h5 class="fw-bold">MÁQUINA DE DONAS</h5>
+                            <p class="product-specs">750W. Superficie antiadherente fácil de limpiar.</p>
+                            <div class="text-end"><span class="price-tag">$37.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/fuente.jpg" class="card-img-top product-img" alt="Fuente">
+                        <div class="product-body">
+                            <h5 class="fw-bold">FUENTE DE VIDRIO REIZEN</h5>
+                            <p class="product-specs">Vidrio templado apto para horno y microondas.</p>
+                            <div class="text-end"><span class="price-tag">$36.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/sandwichera-2.jpg" class="card-img-top product-img" alt="Sandwichera">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SANDWICHERA 2 PANES</h5>
+                            <p class="product-specs">1600W. Compacta y eficiente.</p>
+                            <div class="text-end"><span class="price-tag">$30.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/lonchera.jpg" class="card-img-top product-img" alt="Lonchera">
+                        <div class="product-body">
+                            <h5 class="fw-bold">LONCHERA ELÉCTRICA</h5>
+                            <p class="product-specs">Incluye cargador y set de utensilios.</p>
+                            <div class="text-end"><span class="price-tag">$28.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/mandolina.jpg" class="card-img-top product-img" alt="Mandolina">
+                        <div class="product-body">
+                            <h5 class="fw-bold">MANDOLINA DE COCINA</h5>
+                            <p class="product-specs">10 accesorios para diferentes tipos de corte.</p>
+                            <div class="text-end"><span class="price-tag">$22.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/pava-colores.jpg" class="card-img-top product-img" alt="Pava">
+                        <div class="product-body">
+                            <h5 class="fw-bold">PAVA ELÉCTRICA COLORES</h5>
+                            <p class="product-specs">2 Litros. Marca Chefsito con corte automático.</p>
+                            <div class="text-end"><span class="price-tag">$20.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/batidora-mano.jpg" class="card-img-top product-img" alt="Batidora">
+                        <div class="product-body">
+                            <h5 class="fw-bold">BATIDORA DE MANO</h5>
+                            <p class="product-specs">200W, 7 velocidades para todo tipo de mezclas.</p>
+                            <div class="text-end"><span class="price-tag">$20.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/pava-plata.jpg" class="card-img-top product-img" alt="Pava">
+                        <div class="product-body">
+                            <h5 class="fw-bold">PAVA ELÉCTRICA ACERO</h5>
+                            <p class="product-specs">2 Litros. Marca Kusschen plateada.</p>
+                            <div class="text-end"><span class="price-tag">$18.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/balanza.jpg" class="card-img-top product-img" alt="Balanza">
+                        <div class="product-body">
+                            <h5 class="fw-bold">BALANZA DIGITAL</h5>
+                            <p class="product-specs">Balanza de cocina de alta precisión.</p>
+                            <div class="text-end"><span class="price-tag">$10.000</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ORGANIZACIÓN Y MENAJE -->
+        <section id="menaje" class="category-section text-center">
+            <h2 class="header-title mb-5">VAJILLA</h2>
+            <div class="row g-4 text-start">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/especiero-20.jpg" class="card-img-top product-img" alt="Especiero">
+                        <div class="product-body">
+                            <h5 class="fw-bold">ESPECIERO GIRATORIO x20</h5>
+                            <p class="product-specs">20 frascos de vidrio con base giratoria.</p>
+                            <div class="text-end"><span class="price-tag">$49.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/especiero-16.jpg" class="card-img-top product-img" alt="Especiero">
+                        <div class="product-body">
+                            <h5 class="fw-bold">ESPECIERO GIRATORIO x16</h5>
+                            <p class="product-specs">16 frascos de vidrio con base giratoria.</p>
+                            <div class="text-end"><span class="price-tag">$45.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/especiero-12.jpg" class="card-img-top product-img" alt="Especiero">
+                        <div class="product-body">
+                            <h5 class="fw-bold">ESPECIERO GIRATORIO x12</h5>
+                            <p class="product-specs">12 frascos de vidrio con base giratoria.</p>
+                            <div class="text-end"><span class="price-tag">$35.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/utensilios-18.jpg" class="card-img-top product-img" alt="Utensilios">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SET UTENSILIOS x18</h5>
+                            <p class="product-specs">18 piezas + tabla de picar incluida.</p>
+                            <div class="text-end"><span class="price-tag">$60.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/cuchillos.jpg" class="card-img-top product-img" alt="Cuchillos">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SET CUCHILLOS x5</h5>
+                            <p class="product-specs">5 piezas de alta calidad + pelapapas.</p>
+                            <div class="text-end"><span class="price-tag">$28.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/tramontina.jpg" class="card-img-top product-img" alt="Tramontina">
+                        <div class="product-body">
+                            <h5 class="fw-bold">KIT TRAMONTINA x24</h5>
+                            <p class="product-specs">24 unidades en colores negro o rojo.</p>
+                            <div class="text-end"><span class="price-tag">$28.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/condimentero.jpg" class="card-img-top product-img" alt="Condimentero">
+                        <div class="product-body">
+                            <h5 class="fw-bold">CONDIMENTERO x4</h5>
+                            <p class="product-specs">4 piezas para organización de condimentos.</p>
+                            <div class="text-end"><span class="price-tag">$25.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/utensilios-12.jpg" class="card-img-top product-img" alt="Utensilios">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SET UTENSILIOS x12</h5>
+                            <p class="product-specs">12 piezas variadas para tu cocina.</p>
+                            <div class="text-end"><span class="price-tag">$24.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/hermeticos.jpg" class="card-img-top product-img" alt="Hermeticos">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SET HERMÉTICOS x5</h5>
+                            <p class="product-specs">Hasta 3900cc para almacenamiento seguro.</p>
+                            <div class="text-end"><span class="price-tag">$18.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/milton.jpg" class="card-img-top product-img" alt="Milton">
+                        <div class="product-body">
+                            <h5 class="fw-bold">CUBIERTOS MILTON x24</h5>
+                            <p class="product-specs">24 piezas + pelapapas de regalo.</p>
+                            <div class="text-end"><span class="price-tag">$15.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/platos.jpg" class="card-img-top product-img" alt="Platos">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SET 6 PLATOS PLAYOS</h5>
+                            <p class="product-specs">23 cm de diámetro, diseño clásico.</p>
+                            <div class="text-end"><span class="price-tag">$14.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/apilables.jpg" class="card-img-top product-img" alt="Apilables">
+                        <div class="product-body">
+                            <h5 class="fw-bold">CONTENEDORES APILABLES</h5>
+                            <p class="product-specs">Set de 3 piezas para optimizar espacio.</p>
+                            <div class="text-end"><span class="price-tag">$9.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/vasos.jpg" class="card-img-top product-img" alt="Vasos">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SET 4 VASOS FACETADOS</h5>
+                            <p class="product-specs">400ml de capacidad, diseño elegante.</p>
+                            <div class="text-end"><span class="price-tag">$8.000</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: TÉRMICOS Y BAZAR -->
+        <section id="termicos" class="category-section text-center">
+            <h2 class="header-title mb-5">TERMOS Y BAZAR</h2>
+            <div class="row g-4 text-start">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/stanley.jpg" class="card-img-top product-img" alt="Stanley">
+                        <div class="product-body">
+                            <h5 class="fw-bold">TERMO TIPO STANLEY</h5>
+                            <p class="product-specs">1L. Incluye latas para yerba/azúcar y bombilla.</p>
+                            <div class="text-end"><span class="price-tag">$60.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/termolar.jpg" class="card-img-top product-img" alt="Termolar">
+                        <div class="product-body">
+                            <h5 class="fw-bold">TERMOLAR 1.9L</h5>
+                            <p class="product-specs">Gran capacidad. Incluye bombilla.</p>
+                            <div class="text-end"><span class="price-tag">$40.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/termo-sifon.jpg" class="card-img-top product-img" alt="Termo Sifon">
+                        <div class="product-body">
+                            <h5 class="fw-bold">TERMO SIFÓN 2.5L</h5>
+                            <p class="product-specs">Color plateado. Sistema de bombeo superior.</p>
+                            <div class="text-end"><span class="price-tag">$40.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/set-matero.jpg" class="card-img-top product-img" alt="Set Matero">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SET MATERO 1.2L</h5>
+                            <p class="product-specs">Termo de 1.2L + bombilla incluida.</p>
+                            <div class="text-end"><span class="price-tag">$35.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/quencher-estampado.jpg" class="card-img-top product-img" alt="Quencher">
+                        <div class="product-body">
+                            <h5 class="fw-bold">VASO QUENCHER ESTAMPADO</h5>
+                            <p class="product-specs">1.2L con diseños exclusivos.</p>
+                            <div class="text-end"><span class="price-tag">$22.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/mate-listo.jpg" class="card-img-top product-img" alt="Mate Listo">
+                        <div class="product-body">
+                            <h5 class="fw-bold">MATE LISTO 750cc</h5>
+                            <p class="product-specs">Autocebante ideal para viajes.</p>
+                            <div class="text-end"><span class="price-tag">$21.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/quencher-liso.jpg" class="card-img-top product-img" alt="Quencher">
+                        <div class="product-body">
+                            <h5 class="fw-bold">VASO QUENCHER LISO</h5>
+                            <p class="product-specs">1.2L en colores sólidos.</p>
+                            <div class="text-end"><span class="price-tag">$20.000</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ELECTRÓNICA -->
+        <section id="electronica" class="category-section text-center">
+            <h2 class="header-title mb-5">SONIDO Y TECNOLOGÍA</h2>
+            <div class="row g-4 text-start">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/torre.jpg" class="card-img-top product-img" alt="Torre Sonido">
+                        <div class="product-body">
+                            <h5 class="fw-bold">TORRE DE SONIDO 90cm</h5>
+                            <p class="product-specs">Potencia máxima para el hogar.</p>
+                            <div class="text-end"><span class="price-tag">$200.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/camara.jpg" class="card-img-top product-img" alt="Cámara">
+                        <div class="product-body">
+                            <h5 class="fw-bold">CÁMARA DE SEGURIDAD</h5>
+                            <p class="product-specs">Wi-Fi, apta para interior y exterior.</p>
+                            <div class="text-end"><span class="price-tag">$60.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/parlante-8.jpg" class="card-img-top product-img" alt="Parlante">
+                        <div class="product-body">
+                            <h5 class="fw-bold">PARLANTE DE 8"</h5>
+                            <p class="product-specs">Incluye micrófono para karaoke.</p>
+                            <div class="text-end"><span class="price-tag">$60.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/mochila.jpg" class="card-img-top product-img" alt="Mochila">
+                        <div class="product-body">
+                            <h5 class="fw-bold">MOCHILA CARRITO 3 EN 1</h5>
+                            <p class="product-specs">Incluye lonchera y cartuchera haciendo juego.</p>
+                            <div class="text-end"><span class="price-tag">$55.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/belleza.jpg" class="card-img-top product-img" alt="Combo Belleza">
+                        <div class="product-body">
+                            <h5 class="fw-bold">COMBO BELLEZA</h5>
+                            <p class="product-specs">Planchita de pelo + Secador 2500W.</p>
+                            <div class="text-end"><span class="price-tag">$45.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/soporte.jpg" class="card-img-top product-img" alt="Soporte TV">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SOPORTE TV 40" A 70"</h5>
+                            <p class="product-specs">Modelo fijo de alta resistencia.</p>
+                            <div class="text-end"><span class="price-tag">$30.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/humidificador.jpg" class="card-img-top product-img" alt="Humidificador">
+                        <div class="product-body">
+                            <h5 class="fw-bold">HUMIDIFICADOR LED</h5>
+                            <p class="product-specs">Mejora el aire con luces decorativas.</p>
+                            <div class="text-end"><span class="price-tag">$30.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/perfume.jpg" class="card-img-top product-img" alt="Perfume">
+                        <div class="product-body">
+                            <h5 class="fw-bold">COMBO PERFUME</h5>
+                            <p class="product-specs">Fragancia 30ml + Emulsión corporal.</p>
+                            <div class="text-end"><span class="price-tag">$22.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/luz-emergencia.jpg" class="card-img-top product-img" alt="Luz">
+                        <div class="product-body">
+                            <h5 class="fw-bold">LUZ DE EMERGENCIA</h5>
+                            <p class="product-specs">62 LEDs de alta potencia.</p>
+                            <div class="text-end"><span class="price-tag">$22.000</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: BLANQUERÍA -->
+        <section id="blanqueria" class="category-section text-center">
+            <h2 class="header-title mb-5">BLANQUERÍA Y DORMITORIO</h2>
+            <div class="row g-4 text-start">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/juego-7.jpg" class="card-img-top product-img" alt="Queen">
+                        <div class="product-body">
+                            <h5 class="fw-bold">COMBO QUEEN 7 PIEZAS</h5>
+                            <p class="product-specs">Acolchado + Sábanas + Cortinas.</p>
+                            <div class="text-end"><span class="price-tag">$95.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/blackout.jpg" class="card-img-top product-img" alt="Cortinas">
+                        <div class="product-body">
+                            <h5 class="fw-bold">CORTINAS BLACKOUT</h5>
+                            <p class="product-specs">Engomadas. Set de 2 paños.</p>
+                            <div class="text-end"><span class="price-tag">$48.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/sabanas-duo.jpg" class="card-img-top product-img" alt="Sabanas">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SÁBANAS DÚO 2 1/2</h5>
+                            <p class="product-specs">3600 hilos. 1 lisa + 1 estampada.</p>
+                            <div class="text-end"><span class="price-tag">$45.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/sabanas-polares.jpg" class="card-img-top product-img" alt="Polares">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SÁBANAS POLARES 2 1/2</h5>
+                            <p class="product-specs">Set de 4 piezas térmicas.</p>
+                            <div class="text-end"><span class="price-tag">$44.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/sabanas-ajustables.jpg" class="card-img-top product-img" alt="Ajustables">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SÁBANAS AJUSTABLES</h5>
+                            <p class="product-specs">2 1/2 Plazas. 6500 hilos.</p>
+                            <div class="text-end"><span class="price-tag">$40.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/sabanas-queen.jpg" class="card-img-top product-img" alt="Queen bordada">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SÁBANAS QUEEN BORDADAS</h5>
+                            <p class="product-specs">Casatex. 2600 hilos.</p>
+                            <div class="text-end"><span class="price-tag">$35.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/sabanas-polares-1.jpg" class="card-img-top product-img" alt="Polares 1.5">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SÁBANAS POLARES 1 1/2</h5>
+                            <p class="product-specs">Set de 3 piezas térmicas.</p>
+                            <div class="text-end"><span class="price-tag">$32.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/sabanas-infantiles.jpg" class="card-img-top product-img" alt="Infantiles">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SÁBANAS INFANTILES</h5>
+                            <p class="product-specs">1 1/2 Plazas. Diseños Disney y varios.</p>
+                            <div class="text-end"><span class="price-tag">$30.000</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-product">
+                        <img src="img/toallas.jpg" class="card-img-top product-img" alt="Toallas">
+                        <div class="product-body">
+                            <h5 class="fw-bold">SET DE TOALLAS</h5>
+                            <p class="product-specs">2 toallones + 1 de secado rápido.</p>
+                            <div class="text-end"><span class="price-tag">$20.000</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <p>&copy; 2026 Universo Hogar - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
